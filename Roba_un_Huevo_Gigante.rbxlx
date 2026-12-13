@@ -1,0 +1,5187 @@
+<?xml version='1.0' encoding='utf-8'?>
+<roblox version="4">
+  <Item class="Part" referent="RBX0">
+    <Properties>
+      <string name="Name">Isla central</string>
+      <Vector3 name="Position">
+        <X>0</X>
+        <Y>-2</Y>
+        <Z>0</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>0</X>
+        <Y>-2</Y>
+        <Z>0</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>320</X>
+        <Y>4</Y>
+        <Z>320</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.2</R>
+        <G>0.55</G>
+        <B>0.28</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX1">
+    <Properties>
+      <string name="Name">Pasarela de huevos</string>
+      <Vector3 name="Position">
+        <X>0</X>
+        <Y>1</Y>
+        <Z>0</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>0</X>
+        <Y>1</Y>
+        <Z>0</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>18</X>
+        <Y>2</Y>
+        <Z>170</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.45</R>
+        <G>0.45</G>
+        <B>0.48</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX2">
+    <Properties>
+      <string name="Name">Pasarela secundaria</string>
+      <Vector3 name="Position">
+        <X>-48</X>
+        <Y>1</Y>
+        <Z>0</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-48</X>
+        <Y>1</Y>
+        <Z>0</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>14</X>
+        <Y>2</Y>
+        <Z>130</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.65</R>
+        <G>0.42</G>
+        <B>0.22</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX3">
+    <Properties>
+      <string name="Name">Pasarela secundaria</string>
+      <Vector3 name="Position">
+        <X>48</X>
+        <Y>1</Y>
+        <Z>0</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>48</X>
+        <Y>1</Y>
+        <Z>0</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>14</X>
+        <Y>2</Y>
+        <Z>130</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.65</R>
+        <G>0.42</G>
+        <B>0.22</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX4">
+    <Properties>
+      <string name="Name">Base jugador 1</string>
+      <Vector3 name="Position">
+        <X>-112</X>
+        <Y>2</Y>
+        <Z>-105</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-112</X>
+        <Y>2</Y>
+        <Z>-105</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>26</X>
+        <Y>4</Y>
+        <Z>28</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.25</R>
+        <G>0.35</G>
+        <B>0.65</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX5">
+    <Properties>
+      <string name="Name">Techo base 1</string>
+      <Vector3 name="Position">
+        <X>-112</X>
+        <Y>7</Y>
+        <Z>-105</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-112</X>
+        <Y>7</Y>
+        <Z>-105</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>28</X>
+        <Y>2</Y>
+        <Z>30</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.65</R>
+        <G>0.25</G>
+        <B>0.55</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX6">
+    <Properties>
+      <string name="Name">Puerta base 1</string>
+      <Vector3 name="Position">
+        <X>-112</X>
+        <Y>3</Y>
+        <Z>-90</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-112</X>
+        <Y>3</Y>
+        <Z>-90</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>7</X>
+        <Y>6</Y>
+        <Z>1</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.85</R>
+        <G>0.85</G>
+        <B>0.9</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX7">
+    <Properties>
+      <string name="Name">Base jugador 2</string>
+      <Vector3 name="Position">
+        <X>-80</X>
+        <Y>2</Y>
+        <Z>-105</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-80</X>
+        <Y>2</Y>
+        <Z>-105</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>26</X>
+        <Y>4</Y>
+        <Z>28</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.31</R>
+        <G>0.35</G>
+        <B>0.65</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX8">
+    <Properties>
+      <string name="Name">Techo base 2</string>
+      <Vector3 name="Position">
+        <X>-80</X>
+        <Y>7</Y>
+        <Z>-105</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-80</X>
+        <Y>7</Y>
+        <Z>-105</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>28</X>
+        <Y>2</Y>
+        <Z>30</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.65</R>
+        <G>0.31</G>
+        <B>0.55</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX9">
+    <Properties>
+      <string name="Name">Puerta base 2</string>
+      <Vector3 name="Position">
+        <X>-80</X>
+        <Y>3</Y>
+        <Z>-90</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-80</X>
+        <Y>3</Y>
+        <Z>-90</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>7</X>
+        <Y>6</Y>
+        <Z>1</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.85</R>
+        <G>0.85</G>
+        <B>0.9</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX10">
+    <Properties>
+      <string name="Name">Base jugador 3</string>
+      <Vector3 name="Position">
+        <X>-48</X>
+        <Y>2</Y>
+        <Z>-105</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-48</X>
+        <Y>2</Y>
+        <Z>-105</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>26</X>
+        <Y>4</Y>
+        <Z>28</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.37</R>
+        <G>0.35</G>
+        <B>0.65</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX11">
+    <Properties>
+      <string name="Name">Techo base 3</string>
+      <Vector3 name="Position">
+        <X>-48</X>
+        <Y>7</Y>
+        <Z>-105</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-48</X>
+        <Y>7</Y>
+        <Z>-105</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>28</X>
+        <Y>2</Y>
+        <Z>30</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.65</R>
+        <G>0.37</G>
+        <B>0.55</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX12">
+    <Properties>
+      <string name="Name">Puerta base 3</string>
+      <Vector3 name="Position">
+        <X>-48</X>
+        <Y>3</Y>
+        <Z>-90</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-48</X>
+        <Y>3</Y>
+        <Z>-90</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>7</X>
+        <Y>6</Y>
+        <Z>1</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.85</R>
+        <G>0.85</G>
+        <B>0.9</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX13">
+    <Properties>
+      <string name="Name">Base jugador 4</string>
+      <Vector3 name="Position">
+        <X>-16</X>
+        <Y>2</Y>
+        <Z>-105</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-16</X>
+        <Y>2</Y>
+        <Z>-105</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>26</X>
+        <Y>4</Y>
+        <Z>28</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.43</R>
+        <G>0.35</G>
+        <B>0.65</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX14">
+    <Properties>
+      <string name="Name">Techo base 4</string>
+      <Vector3 name="Position">
+        <X>-16</X>
+        <Y>7</Y>
+        <Z>-105</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-16</X>
+        <Y>7</Y>
+        <Z>-105</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>28</X>
+        <Y>2</Y>
+        <Z>30</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.65</R>
+        <G>0.25</G>
+        <B>0.55</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX15">
+    <Properties>
+      <string name="Name">Puerta base 4</string>
+      <Vector3 name="Position">
+        <X>-16</X>
+        <Y>3</Y>
+        <Z>-90</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-16</X>
+        <Y>3</Y>
+        <Z>-90</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>7</X>
+        <Y>6</Y>
+        <Z>1</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.85</R>
+        <G>0.85</G>
+        <B>0.9</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX16">
+    <Properties>
+      <string name="Name">Base jugador 5</string>
+      <Vector3 name="Position">
+        <X>16</X>
+        <Y>2</Y>
+        <Z>-105</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>16</X>
+        <Y>2</Y>
+        <Z>-105</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>26</X>
+        <Y>4</Y>
+        <Z>28</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.25</R>
+        <G>0.35</G>
+        <B>0.65</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX17">
+    <Properties>
+      <string name="Name">Techo base 5</string>
+      <Vector3 name="Position">
+        <X>16</X>
+        <Y>7</Y>
+        <Z>-105</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>16</X>
+        <Y>7</Y>
+        <Z>-105</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>28</X>
+        <Y>2</Y>
+        <Z>30</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.65</R>
+        <G>0.31</G>
+        <B>0.55</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX18">
+    <Properties>
+      <string name="Name">Puerta base 5</string>
+      <Vector3 name="Position">
+        <X>16</X>
+        <Y>3</Y>
+        <Z>-90</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>16</X>
+        <Y>3</Y>
+        <Z>-90</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>7</X>
+        <Y>6</Y>
+        <Z>1</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.85</R>
+        <G>0.85</G>
+        <B>0.9</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX19">
+    <Properties>
+      <string name="Name">Base jugador 6</string>
+      <Vector3 name="Position">
+        <X>48</X>
+        <Y>2</Y>
+        <Z>-105</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>48</X>
+        <Y>2</Y>
+        <Z>-105</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>26</X>
+        <Y>4</Y>
+        <Z>28</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.31</R>
+        <G>0.35</G>
+        <B>0.65</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX20">
+    <Properties>
+      <string name="Name">Techo base 6</string>
+      <Vector3 name="Position">
+        <X>48</X>
+        <Y>7</Y>
+        <Z>-105</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>48</X>
+        <Y>7</Y>
+        <Z>-105</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>28</X>
+        <Y>2</Y>
+        <Z>30</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.65</R>
+        <G>0.37</G>
+        <B>0.55</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX21">
+    <Properties>
+      <string name="Name">Puerta base 6</string>
+      <Vector3 name="Position">
+        <X>48</X>
+        <Y>3</Y>
+        <Z>-90</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>48</X>
+        <Y>3</Y>
+        <Z>-90</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>7</X>
+        <Y>6</Y>
+        <Z>1</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.85</R>
+        <G>0.85</G>
+        <B>0.9</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX22">
+    <Properties>
+      <string name="Name">Base jugador 7</string>
+      <Vector3 name="Position">
+        <X>80</X>
+        <Y>2</Y>
+        <Z>-105</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>80</X>
+        <Y>2</Y>
+        <Z>-105</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>26</X>
+        <Y>4</Y>
+        <Z>28</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.37</R>
+        <G>0.35</G>
+        <B>0.65</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX23">
+    <Properties>
+      <string name="Name">Techo base 7</string>
+      <Vector3 name="Position">
+        <X>80</X>
+        <Y>7</Y>
+        <Z>-105</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>80</X>
+        <Y>7</Y>
+        <Z>-105</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>28</X>
+        <Y>2</Y>
+        <Z>30</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.65</R>
+        <G>0.25</G>
+        <B>0.55</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX24">
+    <Properties>
+      <string name="Name">Puerta base 7</string>
+      <Vector3 name="Position">
+        <X>80</X>
+        <Y>3</Y>
+        <Z>-90</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>80</X>
+        <Y>3</Y>
+        <Z>-90</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>7</X>
+        <Y>6</Y>
+        <Z>1</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.85</R>
+        <G>0.85</G>
+        <B>0.9</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX25">
+    <Properties>
+      <string name="Name">Base jugador 8</string>
+      <Vector3 name="Position">
+        <X>112</X>
+        <Y>2</Y>
+        <Z>-105</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>112</X>
+        <Y>2</Y>
+        <Z>-105</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>26</X>
+        <Y>4</Y>
+        <Z>28</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.43</R>
+        <G>0.35</G>
+        <B>0.65</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX26">
+    <Properties>
+      <string name="Name">Techo base 8</string>
+      <Vector3 name="Position">
+        <X>112</X>
+        <Y>7</Y>
+        <Z>-105</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>112</X>
+        <Y>7</Y>
+        <Z>-105</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>28</X>
+        <Y>2</Y>
+        <Z>30</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.65</R>
+        <G>0.31</G>
+        <B>0.55</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX27">
+    <Properties>
+      <string name="Name">Puerta base 8</string>
+      <Vector3 name="Position">
+        <X>112</X>
+        <Y>3</Y>
+        <Z>-90</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>112</X>
+        <Y>3</Y>
+        <Z>-90</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>7</X>
+        <Y>6</Y>
+        <Z>1</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.85</R>
+        <G>0.85</G>
+        <B>0.9</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX28">
+    <Properties>
+      <string name="Name">Huevo Común</string>
+      <Vector3 name="Position">
+        <X>-60</X>
+        <Y>5</Y>
+        <Z>-70</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-60</X>
+        <Y>5</Y>
+        <Z>-70</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>5</X>
+        <Y>7</Y>
+        <Z>5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.9</R>
+        <G>0.8</G>
+        <B>0.3</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">1</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX29">
+    <Properties>
+      <string name="Name">Huevo Raro</string>
+      <Vector3 name="Position">
+        <X>-48</X>
+        <Y>5</Y>
+        <Z>-70</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-48</X>
+        <Y>5</Y>
+        <Z>-70</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>5</X>
+        <Y>7</Y>
+        <Z>5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.2</R>
+        <G>0.8</G>
+        <B>1</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">1</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX30">
+    <Properties>
+      <string name="Name">Huevo Épico</string>
+      <Vector3 name="Position">
+        <X>-36</X>
+        <Y>5</Y>
+        <Z>-70</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-36</X>
+        <Y>5</Y>
+        <Z>-70</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>5</X>
+        <Y>7</Y>
+        <Z>5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.7</R>
+        <G>0.25</G>
+        <B>0.9</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">1</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX31">
+    <Properties>
+      <string name="Name">Huevo Legendario</string>
+      <Vector3 name="Position">
+        <X>-24</X>
+        <Y>5</Y>
+        <Z>-70</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-24</X>
+        <Y>5</Y>
+        <Z>-70</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>5</X>
+        <Y>7</Y>
+        <Z>5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>1</R>
+        <G>0.3</G>
+        <B>0.25</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">1</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX32">
+    <Properties>
+      <string name="Name">Huevo Mítico</string>
+      <Vector3 name="Position">
+        <X>-12</X>
+        <Y>5</Y>
+        <Z>-70</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-12</X>
+        <Y>5</Y>
+        <Z>-70</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>5</X>
+        <Y>7</Y>
+        <Z>5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.3</R>
+        <G>1</G>
+        <B>0.5</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">1</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX33">
+    <Properties>
+      <string name="Name">Huevo Secreto</string>
+      <Vector3 name="Position">
+        <X>0</X>
+        <Y>5</Y>
+        <Z>-70</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>0</X>
+        <Y>5</Y>
+        <Z>-70</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>5</X>
+        <Y>7</Y>
+        <Z>5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>1</R>
+        <G>0.55</G>
+        <B>0.15</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">1</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX34">
+    <Properties>
+      <string name="Name">Huevo Común</string>
+      <Vector3 name="Position">
+        <X>12</X>
+        <Y>5</Y>
+        <Z>-70</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>12</X>
+        <Y>5</Y>
+        <Z>-70</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>5</X>
+        <Y>7</Y>
+        <Z>5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.9</R>
+        <G>0.8</G>
+        <B>0.3</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">1</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX35">
+    <Properties>
+      <string name="Name">Huevo Raro</string>
+      <Vector3 name="Position">
+        <X>24</X>
+        <Y>5</Y>
+        <Z>-70</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>24</X>
+        <Y>5</Y>
+        <Z>-70</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>5</X>
+        <Y>7</Y>
+        <Z>5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.2</R>
+        <G>0.8</G>
+        <B>1</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">1</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX36">
+    <Properties>
+      <string name="Name">Huevo Épico</string>
+      <Vector3 name="Position">
+        <X>36</X>
+        <Y>5</Y>
+        <Z>-70</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>36</X>
+        <Y>5</Y>
+        <Z>-70</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>5</X>
+        <Y>7</Y>
+        <Z>5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.7</R>
+        <G>0.25</G>
+        <B>0.9</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">1</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX37">
+    <Properties>
+      <string name="Name">Huevo Legendario</string>
+      <Vector3 name="Position">
+        <X>48</X>
+        <Y>5</Y>
+        <Z>-70</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>48</X>
+        <Y>5</Y>
+        <Z>-70</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>5</X>
+        <Y>7</Y>
+        <Z>5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>1</R>
+        <G>0.3</G>
+        <B>0.25</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">1</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX38">
+    <Properties>
+      <string name="Name">Huevo Mítico</string>
+      <Vector3 name="Position">
+        <X>-60</X>
+        <Y>5</Y>
+        <Z>-46</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-60</X>
+        <Y>5</Y>
+        <Z>-46</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>5</X>
+        <Y>7</Y>
+        <Z>5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.3</R>
+        <G>1</G>
+        <B>0.5</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">1</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX39">
+    <Properties>
+      <string name="Name">Huevo Secreto</string>
+      <Vector3 name="Position">
+        <X>-48</X>
+        <Y>5</Y>
+        <Z>-46</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-48</X>
+        <Y>5</Y>
+        <Z>-46</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>5</X>
+        <Y>7</Y>
+        <Z>5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>1</R>
+        <G>0.55</G>
+        <B>0.15</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">1</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX40">
+    <Properties>
+      <string name="Name">Huevo Común</string>
+      <Vector3 name="Position">
+        <X>-36</X>
+        <Y>5</Y>
+        <Z>-46</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-36</X>
+        <Y>5</Y>
+        <Z>-46</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>5</X>
+        <Y>7</Y>
+        <Z>5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.9</R>
+        <G>0.8</G>
+        <B>0.3</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">1</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX41">
+    <Properties>
+      <string name="Name">Huevo Raro</string>
+      <Vector3 name="Position">
+        <X>-24</X>
+        <Y>5</Y>
+        <Z>-46</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-24</X>
+        <Y>5</Y>
+        <Z>-46</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>5</X>
+        <Y>7</Y>
+        <Z>5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.2</R>
+        <G>0.8</G>
+        <B>1</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">1</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX42">
+    <Properties>
+      <string name="Name">Huevo Épico</string>
+      <Vector3 name="Position">
+        <X>-12</X>
+        <Y>5</Y>
+        <Z>-46</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-12</X>
+        <Y>5</Y>
+        <Z>-46</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>5</X>
+        <Y>7</Y>
+        <Z>5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.7</R>
+        <G>0.25</G>
+        <B>0.9</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">1</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX43">
+    <Properties>
+      <string name="Name">Huevo Legendario</string>
+      <Vector3 name="Position">
+        <X>0</X>
+        <Y>5</Y>
+        <Z>-46</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>0</X>
+        <Y>5</Y>
+        <Z>-46</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>5</X>
+        <Y>7</Y>
+        <Z>5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>1</R>
+        <G>0.3</G>
+        <B>0.25</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">1</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX44">
+    <Properties>
+      <string name="Name">Huevo Mítico</string>
+      <Vector3 name="Position">
+        <X>12</X>
+        <Y>5</Y>
+        <Z>-46</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>12</X>
+        <Y>5</Y>
+        <Z>-46</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>5</X>
+        <Y>7</Y>
+        <Z>5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.3</R>
+        <G>1</G>
+        <B>0.5</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">1</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX45">
+    <Properties>
+      <string name="Name">Huevo Secreto</string>
+      <Vector3 name="Position">
+        <X>24</X>
+        <Y>5</Y>
+        <Z>-46</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>24</X>
+        <Y>5</Y>
+        <Z>-46</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>5</X>
+        <Y>7</Y>
+        <Z>5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>1</R>
+        <G>0.55</G>
+        <B>0.15</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">1</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX46">
+    <Properties>
+      <string name="Name">Huevo Común</string>
+      <Vector3 name="Position">
+        <X>36</X>
+        <Y>5</Y>
+        <Z>-46</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>36</X>
+        <Y>5</Y>
+        <Z>-46</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>5</X>
+        <Y>7</Y>
+        <Z>5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.9</R>
+        <G>0.8</G>
+        <B>0.3</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">1</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX47">
+    <Properties>
+      <string name="Name">Huevo Raro</string>
+      <Vector3 name="Position">
+        <X>48</X>
+        <Y>5</Y>
+        <Z>-46</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>48</X>
+        <Y>5</Y>
+        <Z>-46</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>5</X>
+        <Y>7</Y>
+        <Z>5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.2</R>
+        <G>0.8</G>
+        <B>1</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">1</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX48">
+    <Properties>
+      <string name="Name">Huevo Épico</string>
+      <Vector3 name="Position">
+        <X>-60</X>
+        <Y>5</Y>
+        <Z>-22</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-60</X>
+        <Y>5</Y>
+        <Z>-22</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>5</X>
+        <Y>7</Y>
+        <Z>5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.7</R>
+        <G>0.25</G>
+        <B>0.9</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">1</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX49">
+    <Properties>
+      <string name="Name">Huevo Legendario</string>
+      <Vector3 name="Position">
+        <X>-48</X>
+        <Y>5</Y>
+        <Z>-22</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-48</X>
+        <Y>5</Y>
+        <Z>-22</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>5</X>
+        <Y>7</Y>
+        <Z>5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>1</R>
+        <G>0.3</G>
+        <B>0.25</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">1</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX50">
+    <Properties>
+      <string name="Name">Huevo Mítico</string>
+      <Vector3 name="Position">
+        <X>-36</X>
+        <Y>5</Y>
+        <Z>-22</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-36</X>
+        <Y>5</Y>
+        <Z>-22</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>5</X>
+        <Y>7</Y>
+        <Z>5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.3</R>
+        <G>1</G>
+        <B>0.5</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">1</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX51">
+    <Properties>
+      <string name="Name">Huevo Secreto</string>
+      <Vector3 name="Position">
+        <X>-24</X>
+        <Y>5</Y>
+        <Z>-22</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-24</X>
+        <Y>5</Y>
+        <Z>-22</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>5</X>
+        <Y>7</Y>
+        <Z>5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>1</R>
+        <G>0.55</G>
+        <B>0.15</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">1</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX52">
+    <Properties>
+      <string name="Name">Huevo Común</string>
+      <Vector3 name="Position">
+        <X>-12</X>
+        <Y>5</Y>
+        <Z>-22</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-12</X>
+        <Y>5</Y>
+        <Z>-22</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>5</X>
+        <Y>7</Y>
+        <Z>5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.9</R>
+        <G>0.8</G>
+        <B>0.3</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">1</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX53">
+    <Properties>
+      <string name="Name">Huevo Raro</string>
+      <Vector3 name="Position">
+        <X>0</X>
+        <Y>5</Y>
+        <Z>-22</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>0</X>
+        <Y>5</Y>
+        <Z>-22</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>5</X>
+        <Y>7</Y>
+        <Z>5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.2</R>
+        <G>0.8</G>
+        <B>1</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">1</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX54">
+    <Properties>
+      <string name="Name">Huevo Épico</string>
+      <Vector3 name="Position">
+        <X>12</X>
+        <Y>5</Y>
+        <Z>-22</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>12</X>
+        <Y>5</Y>
+        <Z>-22</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>5</X>
+        <Y>7</Y>
+        <Z>5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.7</R>
+        <G>0.25</G>
+        <B>0.9</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">1</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX55">
+    <Properties>
+      <string name="Name">Huevo Legendario</string>
+      <Vector3 name="Position">
+        <X>24</X>
+        <Y>5</Y>
+        <Z>-22</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>24</X>
+        <Y>5</Y>
+        <Z>-22</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>5</X>
+        <Y>7</Y>
+        <Z>5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>1</R>
+        <G>0.3</G>
+        <B>0.25</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">1</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX56">
+    <Properties>
+      <string name="Name">Huevo Mítico</string>
+      <Vector3 name="Position">
+        <X>36</X>
+        <Y>5</Y>
+        <Z>-22</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>36</X>
+        <Y>5</Y>
+        <Z>-22</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>5</X>
+        <Y>7</Y>
+        <Z>5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.3</R>
+        <G>1</G>
+        <B>0.5</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">1</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX57">
+    <Properties>
+      <string name="Name">Huevo Secreto</string>
+      <Vector3 name="Position">
+        <X>48</X>
+        <Y>5</Y>
+        <Z>-22</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>48</X>
+        <Y>5</Y>
+        <Z>-22</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>5</X>
+        <Y>7</Y>
+        <Z>5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>1</R>
+        <G>0.55</G>
+        <B>0.15</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">1</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX58">
+    <Properties>
+      <string name="Name">Conejo cuerpo</string>
+      <Vector3 name="Position">
+        <X>-70</X>
+        <Y>5</Y>
+        <Z>40</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-70</X>
+        <Y>5</Y>
+        <Z>40</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>7</X>
+        <Y>5</Y>
+        <Z>8</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.9</R>
+        <G>0.85</G>
+        <B>0.75</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX59">
+    <Properties>
+      <string name="Name">Conejo cabeza</string>
+      <Vector3 name="Position">
+        <X>-70</X>
+        <Y>8</Y>
+        <Z>44</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-70</X>
+        <Y>8</Y>
+        <Z>44</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>5</X>
+        <Y>5</Y>
+        <Z>5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.9</R>
+        <G>0.85</G>
+        <B>0.75</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX60">
+    <Properties>
+      <string name="Name">Conejo ojo</string>
+      <Vector3 name="Position">
+        <X>-71.5</X>
+        <Y>9</Y>
+        <Z>46.4</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-71.5</X>
+        <Y>9</Y>
+        <Z>46.4</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>0.7</X>
+        <Y>0.7</Y>
+        <Z>0.4</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.05</R>
+        <G>0.05</G>
+        <B>0.05</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX61">
+    <Properties>
+      <string name="Name">Conejo ojo</string>
+      <Vector3 name="Position">
+        <X>-68.5</X>
+        <Y>9</Y>
+        <Z>46.4</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-68.5</X>
+        <Y>9</Y>
+        <Z>46.4</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>0.7</X>
+        <Y>0.7</Y>
+        <Z>0.4</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.05</R>
+        <G>0.05</G>
+        <B>0.05</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX62">
+    <Properties>
+      <string name="Name">Conejo pata</string>
+      <Vector3 name="Position">
+        <X>-72</X>
+        <Y>3</Y>
+        <Z>38</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-72</X>
+        <Y>3</Y>
+        <Z>38</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>1.5</X>
+        <Y>3</Y>
+        <Z>1.5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.9</R>
+        <G>0.85</G>
+        <B>0.75</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX63">
+    <Properties>
+      <string name="Name">Conejo pata</string>
+      <Vector3 name="Position">
+        <X>-72</X>
+        <Y>3</Y>
+        <Z>42</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-72</X>
+        <Y>3</Y>
+        <Z>42</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>1.5</X>
+        <Y>3</Y>
+        <Z>1.5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.9</R>
+        <G>0.85</G>
+        <B>0.75</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX64">
+    <Properties>
+      <string name="Name">Conejo pata</string>
+      <Vector3 name="Position">
+        <X>-68</X>
+        <Y>3</Y>
+        <Z>38</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-68</X>
+        <Y>3</Y>
+        <Z>38</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>1.5</X>
+        <Y>3</Y>
+        <Z>1.5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.9</R>
+        <G>0.85</G>
+        <B>0.75</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX65">
+    <Properties>
+      <string name="Name">Conejo pata</string>
+      <Vector3 name="Position">
+        <X>-68</X>
+        <Y>3</Y>
+        <Z>42</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-68</X>
+        <Y>3</Y>
+        <Z>42</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>1.5</X>
+        <Y>3</Y>
+        <Z>1.5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.9</R>
+        <G>0.85</G>
+        <B>0.75</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX66">
+    <Properties>
+      <string name="Name">Zorro cuerpo</string>
+      <Vector3 name="Position">
+        <X>-45</X>
+        <Y>5</Y>
+        <Z>40</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-45</X>
+        <Y>5</Y>
+        <Z>40</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>7</X>
+        <Y>5</Y>
+        <Z>8</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.95</R>
+        <G>0.35</G>
+        <B>0.1</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX67">
+    <Properties>
+      <string name="Name">Zorro cabeza</string>
+      <Vector3 name="Position">
+        <X>-45</X>
+        <Y>8</Y>
+        <Z>44</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-45</X>
+        <Y>8</Y>
+        <Z>44</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>5</X>
+        <Y>5</Y>
+        <Z>5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.95</R>
+        <G>0.35</G>
+        <B>0.1</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX68">
+    <Properties>
+      <string name="Name">Zorro ojo</string>
+      <Vector3 name="Position">
+        <X>-46.5</X>
+        <Y>9</Y>
+        <Z>46.4</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-46.5</X>
+        <Y>9</Y>
+        <Z>46.4</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>0.7</X>
+        <Y>0.7</Y>
+        <Z>0.4</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.05</R>
+        <G>0.05</G>
+        <B>0.05</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX69">
+    <Properties>
+      <string name="Name">Zorro ojo</string>
+      <Vector3 name="Position">
+        <X>-43.5</X>
+        <Y>9</Y>
+        <Z>46.4</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-43.5</X>
+        <Y>9</Y>
+        <Z>46.4</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>0.7</X>
+        <Y>0.7</Y>
+        <Z>0.4</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.05</R>
+        <G>0.05</G>
+        <B>0.05</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX70">
+    <Properties>
+      <string name="Name">Zorro pata</string>
+      <Vector3 name="Position">
+        <X>-47</X>
+        <Y>3</Y>
+        <Z>38</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-47</X>
+        <Y>3</Y>
+        <Z>38</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>1.5</X>
+        <Y>3</Y>
+        <Z>1.5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.95</R>
+        <G>0.35</G>
+        <B>0.1</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX71">
+    <Properties>
+      <string name="Name">Zorro pata</string>
+      <Vector3 name="Position">
+        <X>-47</X>
+        <Y>3</Y>
+        <Z>42</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-47</X>
+        <Y>3</Y>
+        <Z>42</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>1.5</X>
+        <Y>3</Y>
+        <Z>1.5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.95</R>
+        <G>0.35</G>
+        <B>0.1</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX72">
+    <Properties>
+      <string name="Name">Zorro pata</string>
+      <Vector3 name="Position">
+        <X>-43</X>
+        <Y>3</Y>
+        <Z>38</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-43</X>
+        <Y>3</Y>
+        <Z>38</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>1.5</X>
+        <Y>3</Y>
+        <Z>1.5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.95</R>
+        <G>0.35</G>
+        <B>0.1</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX73">
+    <Properties>
+      <string name="Name">Zorro pata</string>
+      <Vector3 name="Position">
+        <X>-43</X>
+        <Y>3</Y>
+        <Z>42</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-43</X>
+        <Y>3</Y>
+        <Z>42</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>1.5</X>
+        <Y>3</Y>
+        <Z>1.5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.95</R>
+        <G>0.35</G>
+        <B>0.1</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX74">
+    <Properties>
+      <string name="Name">Gato cuerpo</string>
+      <Vector3 name="Position">
+        <X>-20</X>
+        <Y>5</Y>
+        <Z>40</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-20</X>
+        <Y>5</Y>
+        <Z>40</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>7</X>
+        <Y>5</Y>
+        <Z>8</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.7</R>
+        <G>0.7</G>
+        <B>0.8</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX75">
+    <Properties>
+      <string name="Name">Gato cabeza</string>
+      <Vector3 name="Position">
+        <X>-20</X>
+        <Y>8</Y>
+        <Z>44</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-20</X>
+        <Y>8</Y>
+        <Z>44</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>5</X>
+        <Y>5</Y>
+        <Z>5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.7</R>
+        <G>0.7</G>
+        <B>0.8</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX76">
+    <Properties>
+      <string name="Name">Gato ojo</string>
+      <Vector3 name="Position">
+        <X>-21.5</X>
+        <Y>9</Y>
+        <Z>46.4</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-21.5</X>
+        <Y>9</Y>
+        <Z>46.4</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>0.7</X>
+        <Y>0.7</Y>
+        <Z>0.4</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.05</R>
+        <G>0.05</G>
+        <B>0.05</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX77">
+    <Properties>
+      <string name="Name">Gato ojo</string>
+      <Vector3 name="Position">
+        <X>-18.5</X>
+        <Y>9</Y>
+        <Z>46.4</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-18.5</X>
+        <Y>9</Y>
+        <Z>46.4</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>0.7</X>
+        <Y>0.7</Y>
+        <Z>0.4</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.05</R>
+        <G>0.05</G>
+        <B>0.05</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX78">
+    <Properties>
+      <string name="Name">Gato pata</string>
+      <Vector3 name="Position">
+        <X>-22</X>
+        <Y>3</Y>
+        <Z>38</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-22</X>
+        <Y>3</Y>
+        <Z>38</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>1.5</X>
+        <Y>3</Y>
+        <Z>1.5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.7</R>
+        <G>0.7</G>
+        <B>0.8</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX79">
+    <Properties>
+      <string name="Name">Gato pata</string>
+      <Vector3 name="Position">
+        <X>-22</X>
+        <Y>3</Y>
+        <Z>42</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-22</X>
+        <Y>3</Y>
+        <Z>42</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>1.5</X>
+        <Y>3</Y>
+        <Z>1.5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.7</R>
+        <G>0.7</G>
+        <B>0.8</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX80">
+    <Properties>
+      <string name="Name">Gato pata</string>
+      <Vector3 name="Position">
+        <X>-18</X>
+        <Y>3</Y>
+        <Z>38</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-18</X>
+        <Y>3</Y>
+        <Z>38</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>1.5</X>
+        <Y>3</Y>
+        <Z>1.5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.7</R>
+        <G>0.7</G>
+        <B>0.8</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX81">
+    <Properties>
+      <string name="Name">Gato pata</string>
+      <Vector3 name="Position">
+        <X>-18</X>
+        <Y>3</Y>
+        <Z>42</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-18</X>
+        <Y>3</Y>
+        <Z>42</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>1.5</X>
+        <Y>3</Y>
+        <Z>1.5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.7</R>
+        <G>0.7</G>
+        <B>0.8</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX82">
+    <Properties>
+      <string name="Name">Perro cuerpo</string>
+      <Vector3 name="Position">
+        <X>5</X>
+        <Y>5</Y>
+        <Z>40</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>5</X>
+        <Y>5</Y>
+        <Z>40</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>7</X>
+        <Y>5</Y>
+        <Z>8</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.65</R>
+        <G>0.4</G>
+        <B>0.2</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX83">
+    <Properties>
+      <string name="Name">Perro cabeza</string>
+      <Vector3 name="Position">
+        <X>5</X>
+        <Y>8</Y>
+        <Z>44</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>5</X>
+        <Y>8</Y>
+        <Z>44</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>5</X>
+        <Y>5</Y>
+        <Z>5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.65</R>
+        <G>0.4</G>
+        <B>0.2</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX84">
+    <Properties>
+      <string name="Name">Perro ojo</string>
+      <Vector3 name="Position">
+        <X>3.5</X>
+        <Y>9</Y>
+        <Z>46.4</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>3.5</X>
+        <Y>9</Y>
+        <Z>46.4</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>0.7</X>
+        <Y>0.7</Y>
+        <Z>0.4</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.05</R>
+        <G>0.05</G>
+        <B>0.05</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX85">
+    <Properties>
+      <string name="Name">Perro ojo</string>
+      <Vector3 name="Position">
+        <X>6.5</X>
+        <Y>9</Y>
+        <Z>46.4</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>6.5</X>
+        <Y>9</Y>
+        <Z>46.4</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>0.7</X>
+        <Y>0.7</Y>
+        <Z>0.4</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.05</R>
+        <G>0.05</G>
+        <B>0.05</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX86">
+    <Properties>
+      <string name="Name">Perro pata</string>
+      <Vector3 name="Position">
+        <X>3</X>
+        <Y>3</Y>
+        <Z>38</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>3</X>
+        <Y>3</Y>
+        <Z>38</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>1.5</X>
+        <Y>3</Y>
+        <Z>1.5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.65</R>
+        <G>0.4</G>
+        <B>0.2</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX87">
+    <Properties>
+      <string name="Name">Perro pata</string>
+      <Vector3 name="Position">
+        <X>3</X>
+        <Y>3</Y>
+        <Z>42</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>3</X>
+        <Y>3</Y>
+        <Z>42</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>1.5</X>
+        <Y>3</Y>
+        <Z>1.5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.65</R>
+        <G>0.4</G>
+        <B>0.2</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX88">
+    <Properties>
+      <string name="Name">Perro pata</string>
+      <Vector3 name="Position">
+        <X>7</X>
+        <Y>3</Y>
+        <Z>38</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>7</X>
+        <Y>3</Y>
+        <Z>38</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>1.5</X>
+        <Y>3</Y>
+        <Z>1.5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.65</R>
+        <G>0.4</G>
+        <B>0.2</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX89">
+    <Properties>
+      <string name="Name">Perro pata</string>
+      <Vector3 name="Position">
+        <X>7</X>
+        <Y>3</Y>
+        <Z>42</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>7</X>
+        <Y>3</Y>
+        <Z>42</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>1.5</X>
+        <Y>3</Y>
+        <Z>1.5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.65</R>
+        <G>0.4</G>
+        <B>0.2</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX90">
+    <Properties>
+      <string name="Name">Pato cuerpo</string>
+      <Vector3 name="Position">
+        <X>30</X>
+        <Y>5</Y>
+        <Z>40</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>30</X>
+        <Y>5</Y>
+        <Z>40</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>7</X>
+        <Y>5</Y>
+        <Z>8</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>1</R>
+        <G>0.85</G>
+        <B>0.15</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX91">
+    <Properties>
+      <string name="Name">Pato cabeza</string>
+      <Vector3 name="Position">
+        <X>30</X>
+        <Y>8</Y>
+        <Z>44</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>30</X>
+        <Y>8</Y>
+        <Z>44</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>5</X>
+        <Y>5</Y>
+        <Z>5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>1</R>
+        <G>0.85</G>
+        <B>0.15</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX92">
+    <Properties>
+      <string name="Name">Pato ojo</string>
+      <Vector3 name="Position">
+        <X>28.5</X>
+        <Y>9</Y>
+        <Z>46.4</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>28.5</X>
+        <Y>9</Y>
+        <Z>46.4</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>0.7</X>
+        <Y>0.7</Y>
+        <Z>0.4</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.05</R>
+        <G>0.05</G>
+        <B>0.05</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX93">
+    <Properties>
+      <string name="Name">Pato ojo</string>
+      <Vector3 name="Position">
+        <X>31.5</X>
+        <Y>9</Y>
+        <Z>46.4</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>31.5</X>
+        <Y>9</Y>
+        <Z>46.4</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>0.7</X>
+        <Y>0.7</Y>
+        <Z>0.4</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.05</R>
+        <G>0.05</G>
+        <B>0.05</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX94">
+    <Properties>
+      <string name="Name">Pato pata</string>
+      <Vector3 name="Position">
+        <X>28</X>
+        <Y>3</Y>
+        <Z>38</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>28</X>
+        <Y>3</Y>
+        <Z>38</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>1.5</X>
+        <Y>3</Y>
+        <Z>1.5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>1</R>
+        <G>0.85</G>
+        <B>0.15</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX95">
+    <Properties>
+      <string name="Name">Pato pata</string>
+      <Vector3 name="Position">
+        <X>28</X>
+        <Y>3</Y>
+        <Z>42</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>28</X>
+        <Y>3</Y>
+        <Z>42</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>1.5</X>
+        <Y>3</Y>
+        <Z>1.5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>1</R>
+        <G>0.85</G>
+        <B>0.15</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX96">
+    <Properties>
+      <string name="Name">Pato pata</string>
+      <Vector3 name="Position">
+        <X>32</X>
+        <Y>3</Y>
+        <Z>38</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>32</X>
+        <Y>3</Y>
+        <Z>38</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>1.5</X>
+        <Y>3</Y>
+        <Z>1.5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>1</R>
+        <G>0.85</G>
+        <B>0.15</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX97">
+    <Properties>
+      <string name="Name">Pato pata</string>
+      <Vector3 name="Position">
+        <X>32</X>
+        <Y>3</Y>
+        <Z>42</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>32</X>
+        <Y>3</Y>
+        <Z>42</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>1.5</X>
+        <Y>3</Y>
+        <Z>1.5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>1</R>
+        <G>0.85</G>
+        <B>0.15</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX98">
+    <Properties>
+      <string name="Name">Dragón cuerpo</string>
+      <Vector3 name="Position">
+        <X>55</X>
+        <Y>5</Y>
+        <Z>40</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>55</X>
+        <Y>5</Y>
+        <Z>40</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>7</X>
+        <Y>5</Y>
+        <Z>8</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.2</R>
+        <G>0.75</G>
+        <B>0.3</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX99">
+    <Properties>
+      <string name="Name">Dragón cabeza</string>
+      <Vector3 name="Position">
+        <X>55</X>
+        <Y>8</Y>
+        <Z>44</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>55</X>
+        <Y>8</Y>
+        <Z>44</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>5</X>
+        <Y>5</Y>
+        <Z>5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.2</R>
+        <G>0.75</G>
+        <B>0.3</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX100">
+    <Properties>
+      <string name="Name">Dragón ojo</string>
+      <Vector3 name="Position">
+        <X>53.5</X>
+        <Y>9</Y>
+        <Z>46.4</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>53.5</X>
+        <Y>9</Y>
+        <Z>46.4</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>0.7</X>
+        <Y>0.7</Y>
+        <Z>0.4</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.05</R>
+        <G>0.05</G>
+        <B>0.05</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX101">
+    <Properties>
+      <string name="Name">Dragón ojo</string>
+      <Vector3 name="Position">
+        <X>56.5</X>
+        <Y>9</Y>
+        <Z>46.4</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>56.5</X>
+        <Y>9</Y>
+        <Z>46.4</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>0.7</X>
+        <Y>0.7</Y>
+        <Z>0.4</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.05</R>
+        <G>0.05</G>
+        <B>0.05</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX102">
+    <Properties>
+      <string name="Name">Dragón pata</string>
+      <Vector3 name="Position">
+        <X>53</X>
+        <Y>3</Y>
+        <Z>38</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>53</X>
+        <Y>3</Y>
+        <Z>38</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>1.5</X>
+        <Y>3</Y>
+        <Z>1.5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.2</R>
+        <G>0.75</G>
+        <B>0.3</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX103">
+    <Properties>
+      <string name="Name">Dragón pata</string>
+      <Vector3 name="Position">
+        <X>53</X>
+        <Y>3</Y>
+        <Z>42</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>53</X>
+        <Y>3</Y>
+        <Z>42</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>1.5</X>
+        <Y>3</Y>
+        <Z>1.5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.2</R>
+        <G>0.75</G>
+        <B>0.3</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX104">
+    <Properties>
+      <string name="Name">Dragón pata</string>
+      <Vector3 name="Position">
+        <X>57</X>
+        <Y>3</Y>
+        <Z>38</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>57</X>
+        <Y>3</Y>
+        <Z>38</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>1.5</X>
+        <Y>3</Y>
+        <Z>1.5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.2</R>
+        <G>0.75</G>
+        <B>0.3</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX105">
+    <Properties>
+      <string name="Name">Dragón pata</string>
+      <Vector3 name="Position">
+        <X>57</X>
+        <Y>3</Y>
+        <Z>42</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>57</X>
+        <Y>3</Y>
+        <Z>42</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>1.5</X>
+        <Y>3</Y>
+        <Z>1.5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.2</R>
+        <G>0.75</G>
+        <B>0.3</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX106">
+    <Properties>
+      <string name="Name">Unicornio cuerpo</string>
+      <Vector3 name="Position">
+        <X>80</X>
+        <Y>5</Y>
+        <Z>40</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>80</X>
+        <Y>5</Y>
+        <Z>40</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>7</X>
+        <Y>5</Y>
+        <Z>8</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.9</R>
+        <G>0.5</G>
+        <B>0.9</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX107">
+    <Properties>
+      <string name="Name">Unicornio cabeza</string>
+      <Vector3 name="Position">
+        <X>80</X>
+        <Y>8</Y>
+        <Z>44</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>80</X>
+        <Y>8</Y>
+        <Z>44</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>5</X>
+        <Y>5</Y>
+        <Z>5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.9</R>
+        <G>0.5</G>
+        <B>0.9</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX108">
+    <Properties>
+      <string name="Name">Unicornio ojo</string>
+      <Vector3 name="Position">
+        <X>78.5</X>
+        <Y>9</Y>
+        <Z>46.4</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>78.5</X>
+        <Y>9</Y>
+        <Z>46.4</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>0.7</X>
+        <Y>0.7</Y>
+        <Z>0.4</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.05</R>
+        <G>0.05</G>
+        <B>0.05</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX109">
+    <Properties>
+      <string name="Name">Unicornio ojo</string>
+      <Vector3 name="Position">
+        <X>81.5</X>
+        <Y>9</Y>
+        <Z>46.4</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>81.5</X>
+        <Y>9</Y>
+        <Z>46.4</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>0.7</X>
+        <Y>0.7</Y>
+        <Z>0.4</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.05</R>
+        <G>0.05</G>
+        <B>0.05</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX110">
+    <Properties>
+      <string name="Name">Unicornio pata</string>
+      <Vector3 name="Position">
+        <X>78</X>
+        <Y>3</Y>
+        <Z>38</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>78</X>
+        <Y>3</Y>
+        <Z>38</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>1.5</X>
+        <Y>3</Y>
+        <Z>1.5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.9</R>
+        <G>0.5</G>
+        <B>0.9</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX111">
+    <Properties>
+      <string name="Name">Unicornio pata</string>
+      <Vector3 name="Position">
+        <X>78</X>
+        <Y>3</Y>
+        <Z>42</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>78</X>
+        <Y>3</Y>
+        <Z>42</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>1.5</X>
+        <Y>3</Y>
+        <Z>1.5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.9</R>
+        <G>0.5</G>
+        <B>0.9</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX112">
+    <Properties>
+      <string name="Name">Unicornio pata</string>
+      <Vector3 name="Position">
+        <X>82</X>
+        <Y>3</Y>
+        <Z>38</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>82</X>
+        <Y>3</Y>
+        <Z>38</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>1.5</X>
+        <Y>3</Y>
+        <Z>1.5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.9</R>
+        <G>0.5</G>
+        <B>0.9</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX113">
+    <Properties>
+      <string name="Name">Unicornio pata</string>
+      <Vector3 name="Position">
+        <X>82</X>
+        <Y>3</Y>
+        <Z>42</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>82</X>
+        <Y>3</Y>
+        <Z>42</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>1.5</X>
+        <Y>3</Y>
+        <Z>1.5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.9</R>
+        <G>0.5</G>
+        <B>0.9</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX114">
+    <Properties>
+      <string name="Name">Capibara cuerpo</string>
+      <Vector3 name="Position">
+        <X>105</X>
+        <Y>5</Y>
+        <Z>40</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>105</X>
+        <Y>5</Y>
+        <Z>40</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>7</X>
+        <Y>5</Y>
+        <Z>8</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.55</R>
+        <G>0.35</G>
+        <B>0.2</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX115">
+    <Properties>
+      <string name="Name">Capibara cabeza</string>
+      <Vector3 name="Position">
+        <X>105</X>
+        <Y>8</Y>
+        <Z>44</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>105</X>
+        <Y>8</Y>
+        <Z>44</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>5</X>
+        <Y>5</Y>
+        <Z>5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.55</R>
+        <G>0.35</G>
+        <B>0.2</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX116">
+    <Properties>
+      <string name="Name">Capibara ojo</string>
+      <Vector3 name="Position">
+        <X>103.5</X>
+        <Y>9</Y>
+        <Z>46.4</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>103.5</X>
+        <Y>9</Y>
+        <Z>46.4</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>0.7</X>
+        <Y>0.7</Y>
+        <Z>0.4</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.05</R>
+        <G>0.05</G>
+        <B>0.05</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX117">
+    <Properties>
+      <string name="Name">Capibara ojo</string>
+      <Vector3 name="Position">
+        <X>106.5</X>
+        <Y>9</Y>
+        <Z>46.4</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>106.5</X>
+        <Y>9</Y>
+        <Z>46.4</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>0.7</X>
+        <Y>0.7</Y>
+        <Z>0.4</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.05</R>
+        <G>0.05</G>
+        <B>0.05</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX118">
+    <Properties>
+      <string name="Name">Capibara pata</string>
+      <Vector3 name="Position">
+        <X>103</X>
+        <Y>3</Y>
+        <Z>38</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>103</X>
+        <Y>3</Y>
+        <Z>38</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>1.5</X>
+        <Y>3</Y>
+        <Z>1.5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.55</R>
+        <G>0.35</G>
+        <B>0.2</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX119">
+    <Properties>
+      <string name="Name">Capibara pata</string>
+      <Vector3 name="Position">
+        <X>103</X>
+        <Y>3</Y>
+        <Z>42</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>103</X>
+        <Y>3</Y>
+        <Z>42</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>1.5</X>
+        <Y>3</Y>
+        <Z>1.5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.55</R>
+        <G>0.35</G>
+        <B>0.2</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX120">
+    <Properties>
+      <string name="Name">Capibara pata</string>
+      <Vector3 name="Position">
+        <X>107</X>
+        <Y>3</Y>
+        <Z>38</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>107</X>
+        <Y>3</Y>
+        <Z>38</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>1.5</X>
+        <Y>3</Y>
+        <Z>1.5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.55</R>
+        <G>0.35</G>
+        <B>0.2</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX121">
+    <Properties>
+      <string name="Name">Capibara pata</string>
+      <Vector3 name="Position">
+        <X>107</X>
+        <Y>3</Y>
+        <Z>42</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>107</X>
+        <Y>3</Y>
+        <Z>42</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>1.5</X>
+        <Y>3</Y>
+        <Z>1.5</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.55</R>
+        <G>0.35</G>
+        <B>0.2</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX122">
+    <Properties>
+      <string name="Name">Jefe Dragón Colosal cuerpo</string>
+      <Vector3 name="Position">
+        <X>-100</X>
+        <Y>8</Y>
+        <Z>90</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-100</X>
+        <Y>8</Y>
+        <Z>90</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>24</X>
+        <Y>18</Y>
+        <Z>30</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.8</R>
+        <G>0.15</G>
+        <B>0.12</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX123">
+    <Properties>
+      <string name="Name">Jefe Dragón Colosal cabeza</string>
+      <Vector3 name="Position">
+        <X>-100</X>
+        <Y>23.0</Y>
+        <Z>94</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-100</X>
+        <Y>23.0</Y>
+        <Z>94</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>16.799999999999997</X>
+        <Y>12</Y>
+        <Z>15.0</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.8</R>
+        <G>0.15</G>
+        <B>0.12</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX124">
+    <Properties>
+      <string name="Name">Arena Jefe Dragón Colosal</string>
+      <Vector3 name="Position">
+        <X>-100</X>
+        <Y>1</Y>
+        <Z>90</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-100</X>
+        <Y>1</Y>
+        <Z>90</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>48</X>
+        <Y>2</Y>
+        <Z>48</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.35</R>
+        <G>0.25</G>
+        <B>0.25</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX125">
+    <Properties>
+      <string name="Name">Rey Huevo cuerpo</string>
+      <Vector3 name="Position">
+        <X>0</X>
+        <Y>8</Y>
+        <Z>100</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>0</X>
+        <Y>8</Y>
+        <Z>100</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>22</X>
+        <Y>24</Y>
+        <Z>22</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>1</R>
+        <G>0.75</G>
+        <B>0.1</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX126">
+    <Properties>
+      <string name="Name">Rey Huevo cabeza</string>
+      <Vector3 name="Position">
+        <X>0</X>
+        <Y>26.0</Y>
+        <Z>104</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>0</X>
+        <Y>26.0</Y>
+        <Z>104</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>15.399999999999999</X>
+        <Y>12</Y>
+        <Z>11.0</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>1</R>
+        <G>0.75</G>
+        <B>0.1</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX127">
+    <Properties>
+      <string name="Name">Arena Rey Huevo</string>
+      <Vector3 name="Position">
+        <X>0</X>
+        <Y>1</Y>
+        <Z>100</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>0</X>
+        <Y>1</Y>
+        <Z>100</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>48</X>
+        <Y>2</Y>
+        <Z>48</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.35</R>
+        <G>0.25</G>
+        <B>0.25</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX128">
+    <Properties>
+      <string name="Name">Gólem de la Granja cuerpo</string>
+      <Vector3 name="Position">
+        <X>100</X>
+        <Y>8</Y>
+        <Z>90</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>100</X>
+        <Y>8</Y>
+        <Z>90</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>28</X>
+        <Y>22</Y>
+        <Z>26</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.35</R>
+        <G>0.45</G>
+        <B>0.5</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX129">
+    <Properties>
+      <string name="Name">Gólem de la Granja cabeza</string>
+      <Vector3 name="Position">
+        <X>100</X>
+        <Y>25.0</Y>
+        <Z>94</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>100</X>
+        <Y>25.0</Y>
+        <Z>94</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>19.599999999999998</X>
+        <Y>12</Y>
+        <Z>13.0</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.35</R>
+        <G>0.45</G>
+        <B>0.5</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX130">
+    <Properties>
+      <string name="Name">Arena Gólem de la Granja</string>
+      <Vector3 name="Position">
+        <X>100</X>
+        <Y>1</Y>
+        <Z>90</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>100</X>
+        <Y>1</Y>
+        <Z>90</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>48</X>
+        <Y>2</Y>
+        <Z>48</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.35</R>
+        <G>0.25</G>
+        <B>0.25</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX131">
+    <Properties>
+      <string name="Name">Bosque secreto</string>
+      <Vector3 name="Position">
+        <X>-120</X>
+        <Y>1</Y>
+        <Z>0</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>-120</X>
+        <Y>1</Y>
+        <Z>0</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>42</X>
+        <Y>2</Y>
+        <Z>48</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.1</R>
+        <G>0.4</G>
+        <B>0.15</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX132">
+    <Properties>
+      <string name="Name">Volcán</string>
+      <Vector3 name="Position">
+        <X>120</X>
+        <Y>1</Y>
+        <Z>0</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>120</X>
+        <Y>1</Y>
+        <Z>0</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>42</X>
+        <Y>2</Y>
+        <Z>48</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.5</R>
+        <G>0.15</G>
+        <B>0.1</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX133">
+    <Properties>
+      <string name="Name">Cueva cristal</string>
+      <Vector3 name="Position">
+        <X>0</X>
+        <Y>1</Y>
+        <Z>140</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>0</X>
+        <Y>1</Y>
+        <Z>140</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>55</X>
+        <Y>2</Y>
+        <Z>35</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.25</R>
+        <G>0.35</G>
+        <B>0.65</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="Part" referent="RBX134">
+    <Properties>
+      <string name="Name">Lago</string>
+      <Vector3 name="Position">
+        <X>0</X>
+        <Y>1</Y>
+        <Z>-35</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>0</X>
+        <Y>1</Y>
+        <Z>-35</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>65</X>
+        <Y>1</Y>
+        <Z>30</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.1</R>
+        <G>0.45</G>
+        <B>0.8</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+      <token name="Shape">0</token>
+    </Properties>
+  </Item>
+  <Item class="SpawnLocation" referent="RBX135">
+    <Properties>
+      <string name="Name">Spawn central</string>
+      <Vector3 name="Position">
+        <X>0</X>
+        <Y>3</Y>
+        <Z>-125</Z>
+      </Vector3>
+      <CoordinateFrame name="CFrame">
+        <X>0</X>
+        <Y>3</Y>
+        <Z>-125</Z>
+        <R00>1</R00>
+        <R01>0</R01>
+        <R02>0</R02>
+        <R10>0</R10>
+        <R11>1</R11>
+        <R12>0</R12>
+        <R20>0</R20>
+        <R21>0</R21>
+        <R22>1</R22>
+      </CoordinateFrame>
+      <Vector3 name="Size">
+        <X>8</X>
+        <Y>1</Y>
+        <Z>8</Z>
+      </Vector3>
+      <Color3 name="Color">
+        <R>0.2</R>
+        <G>1</G>
+        <B>0.2</B>
+      </Color3>
+      <bool name="Anchored">true</bool>
+      <bool name="CanCollide">true</bool>
+      <token name="Material">1</token>
+    </Properties>
+  </Item>
+  <Item class="Script" referent="RBX136">
+    <Properties>
+      <string name="Name">Contador de huevos</string>
+      <ProtectedString name="Source">local Players = game:GetService("Players")
+-- Roba un Huevo: estructura inicial del contador
+Players.PlayerAdded:Connect(function(player)
+ local leaderstats = Instance.new("Folder")
+ leaderstats.Name = "leaderstats"
+ leaderstats.Parent = player
+ local huevos = Instance.new("IntValue")
+ huevos.Name = "Huevos"
+ huevos.Value = 0
+ huevos.Parent = leaderstats
+end)
+</ProtectedString>
+    </Properties>
+  </Item>
+</roblox>
