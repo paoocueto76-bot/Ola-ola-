@@ -1,0 +1,557 @@
+<?xml version='1.0' encoding='utf-8'?>
+<roblox version="4">
+  <Item class="Model" referent="RBX54ED4AEC00564BF789124DFF6C88BF25">
+    <Properties>
+      <string name="Name">AutoRealista_RBXLX</string>
+    </Properties>
+    <Item class="Part" referent="RBXA14458BF15154362BB08E11692C3743C">
+      <Properties>
+        <string name="Name">Chassis</string>
+        <Vector3 name="Size">
+          <X>6</X>
+          <Y>1.2</Y>
+          <Z>10</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>0</X>
+          <Y>3</Y>
+          <Z>0</Z>
+          <R00>1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>1</R22>
+        </CoordinateFrame>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">true</bool>
+        <Color3uint8 name="Color3uint8">(45, 45, 48)</Color3uint8>
+        <token name="Material">Metal</token>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX816ADBB5C02A4725976B7BDBA330D393">
+      <Properties>
+        <string name="Name">Hood</string>
+        <Vector3 name="Size">
+          <X>5.6</X>
+          <Y>0.8</Y>
+          <Z>3.1</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>0</X>
+          <Y>3.85</Y>
+          <Z>-3.4</Z>
+          <R00>1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>1</R22>
+        </CoordinateFrame>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">true</bool>
+        <Color3uint8 name="Color3uint8">(190, 25, 30)</Color3uint8>
+        <token name="Material">Plastic</token>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX381FAF229D7348FBBEC1003C64B5C71F">
+      <Properties>
+        <string name="Name">Roof</string>
+        <Vector3 name="Size">
+          <X>4.4</X>
+          <Y>0.35</Y>
+          <Z>3.8</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>0</X>
+          <Y>5.3</Y>
+          <Z>0.3</Z>
+          <R00>1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>1</R22>
+        </CoordinateFrame>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">true</bool>
+        <Color3uint8 name="Color3uint8">(190, 25, 30)</Color3uint8>
+        <token name="Material">Plastic</token>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX36B1C84CA13A49BBBC4A711C7B255FE6">
+      <Properties>
+        <string name="Name">FrontBumper</string>
+        <Vector3 name="Size">
+          <X>5.8</X>
+          <Y>0.55</Y>
+          <Z>0.5</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>0</X>
+          <Y>3.2</Y>
+          <Z>-5.25</Z>
+          <R00>1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>1</R22>
+        </CoordinateFrame>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">true</bool>
+        <Color3uint8 name="Color3uint8">(60, 60, 60)</Color3uint8>
+        <token name="Material">Plastic</token>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBXB5EDB2244FB44CECA89EA4CE1F3A014C">
+      <Properties>
+        <string name="Name">RearBumper</string>
+        <Vector3 name="Size">
+          <X>5.8</X>
+          <Y>0.55</Y>
+          <Z>0.5</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>0</X>
+          <Y>3.2</Y>
+          <Z>5.25</Z>
+          <R00>1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>1</R22>
+        </CoordinateFrame>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">true</bool>
+        <Color3uint8 name="Color3uint8">(60, 60, 60)</Color3uint8>
+        <token name="Material">Plastic</token>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBXAAFB31BC0AA343CC972D8D7FCDC22A65">
+      <Properties>
+        <string name="Name">LeftDoor</string>
+        <Vector3 name="Size">
+          <X>0.35</X>
+          <Y>1.7</Y>
+          <Z>2.8</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>-2.85</X>
+          <Y>4.1</Y>
+          <Z>0.2</Z>
+          <R00>1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>1</R22>
+        </CoordinateFrame>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">true</bool>
+        <Color3uint8 name="Color3uint8">(175, 20, 28)</Color3uint8>
+        <token name="Material">Plastic</token>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX13E546D407004E48ADA4CC81B0D3EC82">
+      <Properties>
+        <string name="Name">RightDoor</string>
+        <Vector3 name="Size">
+          <X>0.35</X>
+          <Y>1.7</Y>
+          <Z>2.8</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>2.85</X>
+          <Y>4.1</Y>
+          <Z>0.2</Z>
+          <R00>1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>1</R22>
+        </CoordinateFrame>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">true</bool>
+        <Color3uint8 name="Color3uint8">(175, 20, 28)</Color3uint8>
+        <token name="Material">Plastic</token>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX2DD6DADBDD4546F9BB7C09A463A55787">
+      <Properties>
+        <string name="Name">Windshield</string>
+        <Vector3 name="Size">
+          <X>4.1</X>
+          <Y>1.1</Y>
+          <Z>0.15</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>0</X>
+          <Y>4.8</Y>
+          <Z>-1.4</Z>
+          <R00>1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>1</R22>
+        </CoordinateFrame>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">true</bool>
+        <Color3uint8 name="Color3uint8">(80, 170, 210)</Color3uint8>
+        <token name="Material">Glass</token>
+        <float name="Transparency">0.35</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBXAB1E00825977450F90A0FA57B8A654BC">
+      <Properties>
+        <string name="Name">RearWindow</string>
+        <Vector3 name="Size">
+          <X>4.1</X>
+          <Y>1.1</Y>
+          <Z>0.15</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>0</X>
+          <Y>4.8</Y>
+          <Z>2.2</Z>
+          <R00>1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>1</R22>
+        </CoordinateFrame>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">true</bool>
+        <Color3uint8 name="Color3uint8">(80, 170, 210)</Color3uint8>
+        <token name="Material">Glass</token>
+        <float name="Transparency">0.35</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX2B6E52865E5B424E82BDA15BC52002B6">
+      <Properties>
+        <string name="Name">LeftFrontWheel</string>
+        <Vector3 name="Size">
+          <X>1.1</X>
+          <Y>2.1</Y>
+          <Z>2.1</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>-3.15</X>
+          <Y>2.2</Y>
+          <Z>-3.1</Z>
+          <R00>1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>1</R22>
+        </CoordinateFrame>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">true</bool>
+        <Color3uint8 name="Color3uint8">(25, 25, 25)</Color3uint8>
+        <token name="Material">Rubber</token>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX1F2831C79656430CAD91A9CB9A306B34">
+      <Properties>
+        <string name="Name">RightFrontWheel</string>
+        <Vector3 name="Size">
+          <X>1.1</X>
+          <Y>2.1</Y>
+          <Z>2.1</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>3.15</X>
+          <Y>2.2</Y>
+          <Z>-3.1</Z>
+          <R00>1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>1</R22>
+        </CoordinateFrame>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">true</bool>
+        <Color3uint8 name="Color3uint8">(25, 25, 25)</Color3uint8>
+        <token name="Material">Rubber</token>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX6DDDA14FDDD847DCAC8BFCB1BF6E0B13">
+      <Properties>
+        <string name="Name">LeftRearWheel</string>
+        <Vector3 name="Size">
+          <X>1.1</X>
+          <Y>2.1</Y>
+          <Z>2.1</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>-3.15</X>
+          <Y>2.2</Y>
+          <Z>3.1</Z>
+          <R00>1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>1</R22>
+        </CoordinateFrame>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">true</bool>
+        <Color3uint8 name="Color3uint8">(25, 25, 25)</Color3uint8>
+        <token name="Material">Rubber</token>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX1E7C2556ECE94AE486F3365504DA53A4">
+      <Properties>
+        <string name="Name">RightRearWheel</string>
+        <Vector3 name="Size">
+          <X>1.1</X>
+          <Y>2.1</Y>
+          <Z>2.1</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>3.15</X>
+          <Y>2.2</Y>
+          <Z>3.1</Z>
+          <R00>1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>1</R22>
+        </CoordinateFrame>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">true</bool>
+        <Color3uint8 name="Color3uint8">(25, 25, 25)</Color3uint8>
+        <token name="Material">Rubber</token>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="VehicleSeat" referent="RBX319A71BF4D12447C8F527175EBBBA1EF">
+      <Properties>
+        <string name="Name">VehicleSeat</string>
+        <Vector3 name="Size">
+          <X>2</X>
+          <Y>1</Y>
+          <Z>2</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>0</X>
+          <Y>4.05</Y>
+          <Z>0.1</Z>
+          <R00>1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>1</R22>
+        </CoordinateFrame>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">true</bool>
+        <Color3uint8 name="Color3uint8">(35, 35, 35)</Color3uint8>
+      </Properties>
+    </Item>
+    <Item class="Script" referent="RBX1774CC5E80A24C84A8AEACC4C33285F5">
+      <Properties>
+        <string name="Name">DriveController</string>
+        <ProtectedString name="Source">-- Auto funcional: controla aceleracion/freno usando VehicleSeat.
+local car = script.Parent
+local seat = car:WaitForChild("VehicleSeat")
+local chassis = car:WaitForChild("Chassis")
+local RunService = game:GetService("RunService")
+local maxSpeed = 95 -- studs/s
+local accel = 75
+local reverseSpeed = 28
+local currentSpeed = 0
+RunService.Heartbeat:Connect(function(dt)
+    if not chassis or not chassis.Parent then return end
+    local throttle = seat.ThrottleFloat
+    local target = throttle &gt;= 0 and throttle * maxSpeed or throttle * reverseSpeed
+    currentSpeed += math.clamp(target-currentSpeed, -accel*dt, accel*dt)
+    local forward = chassis.CFrame.LookVector
+    local velocity = chassis.AssemblyLinearVelocity
+    local horizontal = Vector3.new(forward.X,0,forward.Z) * currentSpeed
+    chassis.AssemblyLinearVelocity = Vector3.new(horizontal.X, velocity.Y, horizontal.Z)
+    local steer = seat.SteerFloat
+    if math.abs(currentSpeed) &gt; 2 then
+      chassis.AssemblyAngularVelocity = Vector3.new(0, -steer * math.min(math.abs(currentSpeed)/16,2.4), 0)
+    end
+end)
+</ProtectedString>
+      </Properties>
+    </Item>
+    <Item class="Script" referent="RBXBB729D6322D04C64A6F1E7D92F5A65C3">
+      <Properties>
+        <string name="Name">CrashDeformation</string>
+        <ProtectedString name="Source">-- Deformacion visual de paneles cuando reciben golpes.
+local car = script.Parent
+local panels = {"FrontBumper", "RearBumper", "Hood", "LeftDoor", "RightDoor", "Roof"}
+local hitCooldown = {}
+for _,name in ipairs(panels) do
+ local panel = car:FindFirstChild(name)
+ if panel and panel:IsA("BasePart") then
+  panel.Touched:Connect(function(hit)
+   if hit:IsDescendantOf(car) or hitCooldown[panel] then return end
+   local speed = panel.AssemblyLinearVelocity.Magnitude
+   if speed &lt; 22 then return end
+   hitCooldown[panel] = true
+   local damage = math.clamp(speed/110,0.08,0.32)
+   panel.Size = Vector3.new(math.max(0.35,panel.Size.X*(1-damage)), math.max(0.25,panel.Size.Y*(1-damage)), math.max(0.35,panel.Size.Z*(1-damage)))
+   panel.Color = panel.Color:Lerp(Color3.fromRGB(75,75,75),0.25)
+   task.delay(0.7,function() hitCooldown[panel] = nil end)
+  end)
+ end
+end
+</ProtectedString>
+      </Properties>
+    </Item>
+    <Item class="WeldConstraint" referent="RBX601A6476E50240DAA80CBF6991A22649">
+      <Properties>
+        <string name="Name">Weld_Hood</string>
+        <Ref name="Part0">RBXA14458BF15154362BB08E11692C3743C</Ref>
+        <Ref name="Part1">RBX816ADBB5C02A4725976B7BDBA330D393</Ref>
+      </Properties>
+    </Item>
+    <Item class="WeldConstraint" referent="RBX298C037B3CDC47C1964DAFF30A9097E1">
+      <Properties>
+        <string name="Name">Weld_Roof</string>
+        <Ref name="Part0">RBXA14458BF15154362BB08E11692C3743C</Ref>
+        <Ref name="Part1">RBX381FAF229D7348FBBEC1003C64B5C71F</Ref>
+      </Properties>
+    </Item>
+    <Item class="WeldConstraint" referent="RBXA7958B6CC68F47EDA26A591416038A90">
+      <Properties>
+        <string name="Name">Weld_FrontBumper</string>
+        <Ref name="Part0">RBXA14458BF15154362BB08E11692C3743C</Ref>
+        <Ref name="Part1">RBX36B1C84CA13A49BBBC4A711C7B255FE6</Ref>
+      </Properties>
+    </Item>
+    <Item class="WeldConstraint" referent="RBXD82FA8171D3F4FC1B19F825EDAEBE111">
+      <Properties>
+        <string name="Name">Weld_RearBumper</string>
+        <Ref name="Part0">RBXA14458BF15154362BB08E11692C3743C</Ref>
+        <Ref name="Part1">RBXB5EDB2244FB44CECA89EA4CE1F3A014C</Ref>
+      </Properties>
+    </Item>
+    <Item class="WeldConstraint" referent="RBX74211B5CD5EF4D19AD6ECEADD54BB884">
+      <Properties>
+        <string name="Name">Weld_LeftDoor</string>
+        <Ref name="Part0">RBXA14458BF15154362BB08E11692C3743C</Ref>
+        <Ref name="Part1">RBXAAFB31BC0AA343CC972D8D7FCDC22A65</Ref>
+      </Properties>
+    </Item>
+    <Item class="WeldConstraint" referent="RBX158DA34B985C429EA05FFBE3DBF6FA16">
+      <Properties>
+        <string name="Name">Weld_RightDoor</string>
+        <Ref name="Part0">RBXA14458BF15154362BB08E11692C3743C</Ref>
+        <Ref name="Part1">RBX13E546D407004E48ADA4CC81B0D3EC82</Ref>
+      </Properties>
+    </Item>
+    <Item class="WeldConstraint" referent="RBX9812B31E13CE46C79E399D512C046C6B">
+      <Properties>
+        <string name="Name">Weld_Windshield</string>
+        <Ref name="Part0">RBXA14458BF15154362BB08E11692C3743C</Ref>
+        <Ref name="Part1">RBX2DD6DADBDD4546F9BB7C09A463A55787</Ref>
+      </Properties>
+    </Item>
+    <Item class="WeldConstraint" referent="RBX45EAD3F4295B4A248DAFF948BD0831CE">
+      <Properties>
+        <string name="Name">Weld_RearWindow</string>
+        <Ref name="Part0">RBXA14458BF15154362BB08E11692C3743C</Ref>
+        <Ref name="Part1">RBXAB1E00825977450F90A0FA57B8A654BC</Ref>
+      </Properties>
+    </Item>
+    <Item class="WeldConstraint" referent="RBX03764C5DC1F04CBE93C031B35803DF8B">
+      <Properties>
+        <string name="Name">Weld_LeftFrontWheel</string>
+        <Ref name="Part0">RBXA14458BF15154362BB08E11692C3743C</Ref>
+        <Ref name="Part1">RBX2B6E52865E5B424E82BDA15BC52002B6</Ref>
+      </Properties>
+    </Item>
+    <Item class="WeldConstraint" referent="RBXA3373CA34FEB4047BE4AD803329E8EB5">
+      <Properties>
+        <string name="Name">Weld_RightFrontWheel</string>
+        <Ref name="Part0">RBXA14458BF15154362BB08E11692C3743C</Ref>
+        <Ref name="Part1">RBX1F2831C79656430CAD91A9CB9A306B34</Ref>
+      </Properties>
+    </Item>
+    <Item class="WeldConstraint" referent="RBXDCA8B0D472F34ACE8E27CD76E94AA89B">
+      <Properties>
+        <string name="Name">Weld_LeftRearWheel</string>
+        <Ref name="Part0">RBXA14458BF15154362BB08E11692C3743C</Ref>
+        <Ref name="Part1">RBX6DDDA14FDDD847DCAC8BFCB1BF6E0B13</Ref>
+      </Properties>
+    </Item>
+    <Item class="WeldConstraint" referent="RBXD61C712EE7D34C9DA47D1E53B545CA1C">
+      <Properties>
+        <string name="Name">Weld_RightRearWheel</string>
+        <Ref name="Part0">RBXA14458BF15154362BB08E11692C3743C</Ref>
+        <Ref name="Part1">RBX1E7C2556ECE94AE486F3365504DA53A4</Ref>
+      </Properties>
+    </Item>
+    <Item class="WeldConstraint" referent="RBX140A7BAFF5454AEE9D101139CD4963C5">
+      <Properties>
+        <string name="Name">Weld_VehicleSeat</string>
+        <Ref name="Part0">RBXA14458BF15154362BB08E11692C3743C</Ref>
+        <Ref name="Part1">RBX319A71BF4D12447C8F527175EBBBA1EF</Ref>
+      </Properties>
+    </Item>
+  </Item>
+</roblox>
